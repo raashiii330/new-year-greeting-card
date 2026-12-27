@@ -1,0 +1,19 @@
+RASHID — NEW YEAR 2027 | CINEMATIC 3D GSAP EDITION
+
+HOW TO RUN
+1. Extract this ZIP.
+2. Open index.html in a modern browser (Chrome, Edge, Firefox, Safari).
+3. Keep an internet connection enabled: Google Fonts and GSAP/ScrollTrigger are loaded from CDNs.
+
+WHAT'S INCLUDED
+- Original off-white + scarlet visual theme and original page content preserved.
+- Cinematic 3D zoom/pull-back transitions on the content scenes.
+- Hero 3D parallax with layered camera movement.
+- Pinned quote scene with a gentle cinematic push-in.
+- Lightweight floating particle effects in the hero.
+- Existing countdown and interactive greeting card retained.
+
+NOTES
+- The page respects the browser's reduced-motion accessibility preference.
+- Animations are tuned for smoothness and adapt to smaller screens.
+- GSAP and ScrollTrigger are loaded from jsDelivr CDN, so internet access is required.
